@@ -1,0 +1,12 @@
+# Compiled binaries
+*.out
+*.o
+*.exe
+max_weight_matching
+
+# macOS
+.DS_Store
+*.dSYM/
+
+# Editor
+.vscode/
